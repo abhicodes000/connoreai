@@ -1,0 +1,17 @@
+[
+  {
+    "email": "mcp-check@example.com",
+    "product": "mcp",
+    "joinedAt": "2026-11-21T22:12:03.876Z"
+  },
+  {
+    "email": "mcp-ui@example.com",
+    "product": "mcp",
+    "joinedAt": "2026-11-21T22:12:36.735Z"
+  },
+  {
+    "email": "abhinaysingh0021@gmail.com",
+    "product": "mcp",
+    "joinedAt": "2026-11-23T18:34:50.936Z"
+  }
+]

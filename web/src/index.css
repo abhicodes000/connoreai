@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./site.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-primary: var(--accent);
+  --color-primary-foreground: #101010;
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--ink);
+  --color-accent: var(--ui-accent);
+  --color-accent-foreground: var(--ink);
+  --color-ring: var(--accent);
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+  --radius: 0.625rem;
+}
+
+:root {
+  --background: #f4f4f2;
+  --foreground: #121212;
+}
+
+.dark {
+  --background: #000000;
+  --foreground: #f4f4f2;
+}

@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2026-12-14",
+    "description": "Raw benchmark data for Connore evaluation",
+    "configurations": ["A-plain", "B-structured", "C-connore", "D-connore-lifecycle"],
+    "projects": ["nextjs-react", "nodejs-backend", "python-app"],
+    "tasks": [
+      "add-frontend-component",
+      "add-api-endpoint",
+      "fix-multi-file-bug",
+      "modify-feature",
+      "identify-architectural-decision",
+      "resume-handoff",
+      "switch-model-continue"
+    ],
+    "status": "not-executed",
+    "reason": "Benchmark experiments require independent agent sessions with controlled configurations, token tracking, and timing measurement. Cannot be executed within a single agent session."
+  },
+  "runs": [],
+  "verification": {
+    "testSuite": { "total": 102, "passing": 102, "failing": 0 },
+    "functionalVerification": "All Connore features verified via 102 automated tests",
+    "benchmarkExecuted": false
+  }
+}

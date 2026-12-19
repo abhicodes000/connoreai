@@ -1,0 +1,16 @@
+{
+  "description": "Inject the connore index, plan and route table when a session starts.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "connore hook",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

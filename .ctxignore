@@ -1,0 +1,10 @@
+# Folders connore skips while scanning
+node_modules
+.git
+dist
+build
+.next
+out
+coverage
+.turbo
+vault

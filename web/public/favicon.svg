@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .top { fill: #17150f }
+    .side { fill: #6d6962 }
+    .band { fill: #2a2824 }
+    @media (prefers-color-scheme: dark) {
+      .top { fill: #e9e4da }
+      .side { fill: #8c867c }
+      .band { fill: #3a342c }
+    }
+  </style>
+  <polygon class="top" points="16,3 29,10.2 16,17.4 3,10.2" />
+  <polygon class="side" points="3,10.2 16,17.4 16,29 3,21.8" />
+  <polygon class="side" points="29,10.2 16,17.4 16,29 29,21.8" opacity="0.72" />
+  <polygon class="band" points="7.2,14.6 16,19.5 16,22.2 7.2,17.3" />
+  <polygon class="band" points="24.8,14.6 16,19.5 16,22.2 24.8,17.3" opacity="0.8" />
+</svg>

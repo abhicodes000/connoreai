@@ -1,0 +1,10 @@
+{
+  "name": "connore",
+  "version": "0.1.1",
+  "description": "Local context layer. Loads the .ctx index, the task route, and the session handoff into Claude Code.",
+  "author": {
+    "name": "Abhinay"
+  },
+  "license": "MIT",
+  "keywords": ["context", "connore", "agents"]
+}

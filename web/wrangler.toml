@@ -1,0 +1,7 @@
+name = "connore"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-24"
+
+[[kv_namespaces]]
+binding = "WAITLIST"
+id = "2ef3ec5228d74bf0af5a201af6c40d7a"

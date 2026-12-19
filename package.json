@@ -1,0 +1,36 @@
+{
+  "name": "connore",
+  "version": "0.2.8",
+  "description": "Local context folder for AI coding agents",
+  "license": "MIT",
+  "author": "Abhinay",
+  "type": "module",
+  "bin": {
+    "connore": "bin/ctxkit.js",
+    "ctxfiles": "bin/ctxkit.js",
+    "ctxkit": "bin/ctxkit.js"
+  },
+  "files": [
+    "bin/ctxkit.js",
+    "src",
+    "packs",
+    "plugins",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "cursor",
+    "codex",
+    "context",
+    "cli"
+  ]
+}
