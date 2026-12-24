@@ -1,0 +1,9 @@
+name = "connore-mcp"
+main = "dist/worker.bundle.js"
+compatibility_date = "2025-03-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "connore-mcp"
+database_id = "8f8c0aac-900b-4409-8a8d-e78eef43874e"

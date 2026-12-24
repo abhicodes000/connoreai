@@ -1,0 +1,16 @@
+{
+  "name": "connore-mcp-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "./node_modules/@esbuild/linux-x64/bin/esbuild worker.js --bundle --format=esm --platform=neutral --conditions=workerd,worker,browser --main-fields=module,main --external:node:* --minify --outfile=dist/worker.bundle.js",
+    "test": "node --test test/worker.test.mjs"
+  },
+  "dependencies": {
+    "@better-auth/infra": "^0.4.36",
+    "better-auth": "1.7.31"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
